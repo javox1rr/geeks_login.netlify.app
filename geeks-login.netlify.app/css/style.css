@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  outline: none;
+}
+/* FONTS */
+@font-face {
+  font-family: Onest;
+  src: url(../fonts/Onest-VariableFont_wght.ttf);
+}
+@font-face {
+  font-family: Poppins;
+  src: url(../fonts/Poppins-Medium.ttf);
+}
+
+/* ANIMATIONS  */
+@keyframes rotate_sale {
+  from {
+    transform: rotate(-8deg);
+  }
+  to {
+    transform: rotate(8deg);
+  }
+}
+
+@keyframes rotate_bg {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* CONTAINER */
+.container {
+  max-width: 430px;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  padding: 10px 25px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+  background-color: #fbf8ce;
+  overflow: hidden;
+}
+/* HEADER */
+.container .logo {
+  margin: auto;
+  position: relative;
+  z-index: 3;
+}
+.container .logo img {
+  display: block;
+  margin: auto;
+}
+/* MAIN */
+.container main .main_text {
+  width: 280px;
+  position: absolute;
+  top: 160px;
+  left: 30px;
+  z-index: 3;
+}
+.container main .sale {
+  width: 100px;
+  position: absolute;
+  top: 120px;
+  right: 35px;
+  animation: rotate_sale 1.2s alternate-reverse infinite linear;
+}
+.container main #kursForm {
+  margin-top: 140px;
+  position: relative;
+  z-index: 3;
+}
+.container main #kursForm select,
+.container main #kursForm input {
+  width: 95%;
+  height: 45px;
+  margin-top: 10px;
+  padding: 10px 25px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 2px solid #11101666;
+  color: black;
+  background: none;
+  font-family: Onest;
+  font-weight: 700;
+  font-style: Regular;
+  font-size: 15.75px;
+  line-height: 16px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+/* DATE WRAPPER */
+.date-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+
+.date-placeholder {
+  position: absolute;
+  top: 57%;
+  left: 34px;
+  transform: translateY(-50%);
+  color: rgb(154, 153, 153);
+  font-family: Onest;
+  font-weight: 700;
+  font-size: Regular;
+  font-size: 15.75px;
+  pointer-events: none;
+  transition: 0.2s ease all;
+}
+
+.date-wrapper input[type="date"]:focus + .date-placeholder,
+.date-wrapper input[type="date"]:valid + .date-placeholder {
+  opacity: 0;
+}
+
+
+
+
+.container main #kursForm select:focus,
+.container main #kursForm input:focus {
+  border: 2px solid #ffdb2d;
+  box-shadow: 0 0 5px #ffcc00;
+}
+
+.container main #kursForm input:last-child {
+  border-radius: 16px;
+  background-color: black;
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 80px;
+}
+
+.container main #kursForm input:last-child:focus {
+  border: 1px solid transparent;
+}
+.container main #kursForm input:last-child:active {
+  transform: scale(0.98);
+  background-color: #222;
+}
+/* FOOTER  */
+.container .FormChecked {
+  width: 100%;
+  margin-top: 60px;
+  margin-bottom: 200px;
+  display: none;
+}
+.container .FormChecked h2 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 30px;
+  line-height: 28px;
+  letter-spacing: -1px;
+  vertical-align: middle;
+  color: #ffcc00;
+  text-shadow: -3px 0 1px #ad22a6;
+}
+
+/* BACKGROUNDS  */
+.backround_images img:first-child {
+  position: absolute;
+  bottom: -12%;
+  right: -50%;
+  z-index: 1;
+  animation: rotate_bg 28s reverse linear infinite;
+}
+
+.backround_images img:last-child {
+  position: absolute;
+  top: -12%;
+  left: -60%;
+  z-index: 1;
+  animation: rotate_bg 28s linear infinite;
+}

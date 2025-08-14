@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geeks Jalaquduq</title>
+    <link
+      rel="shortcut icon"
+      href="src/geeks-logo.svg"
+      type="image/x-icon"
+      style="background-color: white"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- HEADER  -->
+      <header>
+        <figure>
+          <div class="logo">
+            <img src="src/geeks-logo.svg" alt="geeks-logo" />
+            <img src="src/geeks-text.svg" alt="text" />
+            <img src="src/jalaquduq-text.svg" alt="text" />
+          </div>
+        </figure>
+      </header>
+      <!-- MAIN -->
+      <main>
+        <figure>
+          <img class="sale" src="src/sale.svg" alt="sale" />
+          <img
+            class="main_text"
+            src="src/Kompyuter-kurslariga-text.svg"
+            alt="text"
+          />
+        </figure>
+        <form id="kursForm" action="#" method="post">
+          <select id="kursSelect" required>
+            <option value="" disabled selected>Kurslarimiz</option>
+            <option value="computer science">Kompyuter savodxonligi</option>
+            <option value="fast-office">Word, Excel, PowerPoint</option>
+            <option value="web dasturlash">Frontend & Backend</option>
+            <option value="SMM">SMM</option>
+            <option value="Mobilografiya">Mobilografiya</option>
+          </select>
+          <br />
+          <input type="text" id="nameInput" placeholder="Ismingiz" required />
+          <br />
+          <div class="date-wrapper">
+            <input type="date" id="ageInput" required />
+            <span class="date-placeholder">Tug‘ilgan kuningiz</span>
+          </div>
+          <br />
+          <input
+            type="tel"
+            id="phoneInput"
+            placeholder="Telefon"
+            maxlength="18"
+            required
+          />
+          <br />
+          <input type="submit" value="Yuborish" />
+        </form>
+      </main>
+      <!-- FOOTER -->
+      <footer>
+        <div class="FormChecked">
+          <figure>
+            <img src="src/check-logo.svg" alt="check" />
+            <h2>Qabul qilindi !</h2>
+          </figure>
+        </div>
+      </footer>
+      <!-- BCKGROUNDS -->
+      <div class="backround_images">
+        <img src="src/star-1.svg" alt="bg_img" />
+        <img src="src/star-2.svg" alt="bg_img" />
+      </div>
+    </div>
+    <script src="js/index.js"></script>
+  </body>
+</html>
